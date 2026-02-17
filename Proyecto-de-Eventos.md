@@ -1,4 +1,5 @@
 Proyecto de Eventos
+Software 
 
 
 |Nombre   | Correo   | Rol   |
@@ -8,4 +9,5 @@ Proyecto de Eventos
 
 
 Programación II
+
 Universidad Libre - 2026 

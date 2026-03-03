@@ -1,1 +1,0 @@
-[Diagrama de Clase](Diagrama de Clase)

@@ -1,6 +1,10 @@
+Requerirmirntos: 
 
-[Requerimientos](Requerimientos)
+* [Requerimientos](Requerimientos)
+---
 
-[Diagrama de casos de uso](Diagrama-de-casos-de-uso)
+Diseño:
+
+*[Diagrama de casos de uso](Diagrama-de-casos-de-uso)
 
 
